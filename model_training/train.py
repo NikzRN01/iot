@@ -4,11 +4,9 @@ from tensorflow.keras.applications import MobileNetV2
 from tensorflow.keras.preprocessing import image_dataset_from_directory
 import os
 
-# Paths
 train_dir = '../dataset_images/train'
 val_dir = '../dataset_images/val'
 
-# Model & training parameters
 IMG_SIZE = (224, 224)
 BATCH_SIZE = 32
 EPOCHS = 10
@@ -78,7 +76,7 @@ def main():
     plt.close()
 
     # Save the trained Keras model
-    model_save_path = 'model_saved/my_model.keras'  # or 'model_saved/my_model.h5'
+    model_save_path = 'model_saved/my_model.keras' 
     if not os.path.exists('model_saved'):
         os.makedirs('model_saved')
     model.save(model_save_path)

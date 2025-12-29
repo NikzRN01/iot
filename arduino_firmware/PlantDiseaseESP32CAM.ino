@@ -15,7 +15,7 @@
 // Your WiFi credentials & Blynk auth token
 const char* ssid = "YOUR_SSID";
 const char* password = "YOUR_PASSWORD";
-char auth[] = "LOV_MD6M2s7wX7MNxeqIgrFXn7s1gEqB";
+char auth[] = "Sd3y_EBQ5i2OZz_ivJMf7tco6d0i_wNP";
 
 // Camera config for ESP32-CAM AI Thinker module    
 camera_config_t camera_config = {

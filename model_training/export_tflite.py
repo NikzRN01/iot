@@ -9,7 +9,6 @@ def export_tflite(saved_model_dir='model_saved', tflite_filename='model.tflite')
         saved_model_dir (str): Directory of the saved Keras model (.keras or .h5)
         tflite_filename (str): Output filename for the TFLite model
     """
-    # Load Keras model
     print(f"Loading model from {saved_model_dir}...")
     model = tf.keras.models.load_model(saved_model_dir)
 
@@ -24,5 +23,4 @@ def export_tflite(saved_model_dir='model_saved', tflite_filename='model.tflite')
     print(f"TensorFlow Lite model saved at: {tflite_filename}")
 
 if __name__ == '__main__':
-    # Adjust path if your saved model has specific filename or folder
     export_tflite(saved_model_dir='model_saved/my_model.keras', tflite_filename='model.tflite')

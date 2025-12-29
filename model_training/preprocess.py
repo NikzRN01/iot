@@ -7,7 +7,7 @@ def preprocess_image(image):
     Resize and normalize a single image tensor.
     """
     image = tf.image.resize(image, IMG_SIZE)
-    image = image / 255.0  # normalize pixel values to [0,1]
+    image = image / 255.0  
     return image
 
 def augment_image(image):
